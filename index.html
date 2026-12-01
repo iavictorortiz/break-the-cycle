@@ -3,40 +3,206 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Break the Cycle — You Are Not the Only One</title>
+<title>I Started at Seven Years Old — Alfonso Rincón | Break the Cycle</title>
+<meta name="description" content="The true story of a man who has fought an addiction in silence for thirty-one years, since he was seven years old. You are not the only one.">
 <style>
   * { margin: 0; padding: 0; box-sizing: border-box; }
   body {
     font-family: Georgia, 'Times New Roman', serif;
-    background: #faf8f5; color: #1c1a17;
-    min-height: 100vh; display: flex; align-items: center; justify-content: center;
-    padding: 24px 18px;
+    background: #f7f2e7; color: #221e18; line-height: 1.65;
   }
-  .tarjeta { max-width: 430px; width: 100%; text-align: center; }
-  .portada { width: 215px; max-width: 70%; border-radius: 8px; box-shadow: 0 10px 34px rgba(28,26,23,.28); margin-bottom: 28px; }
-  h1 { font-size: 34px; line-height: 1.2; font-weight: bold; margin-bottom: 14px; }
-  .sub { font-size: 17px; line-height: 1.55; color: #45403a; margin-bottom: 30px; }
+  .wrap { max-width: 760px; margin: 0 auto; padding: 0 20px; }
+  /* ---------- Hero ---------- */
+  .hero { text-align: center; padding: 56px 20px 44px; }
+  .hero img.portada {
+    width: 300px; max-width: 78%; border-radius: 6px;
+    box-shadow: 0 18px 44px rgba(34,30,24,.35); margin-bottom: 34px;
+  }
+  .kicker {
+    letter-spacing: 3px; font-size: 12.5px; text-transform: uppercase;
+    color: #a86e00; margin-bottom: 16px;
+  }
+  h1 { font-size: 42px; line-height: 1.15; margin-bottom: 14px; }
+  .subtitle { font-size: 19px; font-style: italic; color: #57503f; margin-bottom: 8px; }
+  .autor { font-size: 16px; color: #57503f; margin-bottom: 30px; }
   .boton {
-    display: block; background: #1c1a17; color: #faf8f5; text-decoration: none;
-    font-size: 18px; padding: 17px 20px; border-radius: 10px; margin-bottom: 14px;
+    display: inline-block; text-decoration: none; font-size: 18px;
+    padding: 16px 34px; border-radius: 10px; margin: 4px 4px 10px;
   }
-  .boton.amazon { background: #a86e00; }
-  .nota { font-size: 13.5px; line-height: 1.5; color: #8a8378; margin-top: 22px; }
-  .frase {
-    font-style: italic; font-size: 16px; line-height: 1.6; color: #45403a;
-    border-top: 1px solid #ddd6cc; margin-top: 34px; padding-top: 24px;
+  .boton.amazon { background: #a86e00; color: #fff8ea; box-shadow: 0 8px 22px rgba(168,110,0,.35); }
+  .boton.telegram { background: #221e18; color: #f7f2e7; }
+  .formatos { font-size: 14px; color: #8a8378; }
+  /* ---------- Hook band ---------- */
+  .gancho {
+    background: #221e18; color: #f7f2e7; text-align: center;
+    padding: 40px 22px; margin: 14px 0 8px;
   }
+  .gancho p { font-size: 23px; font-style: italic; line-height: 1.5; max-width: 620px; margin: 0 auto; }
+  /* ---------- Sections ---------- */
+  section { padding: 40px 0 8px; }
+  h2 {
+    font-size: 27px; margin-bottom: 18px; text-align: center;
+  }
+  h2::after {
+    content: ""; display: block; width: 54px; height: 2px;
+    background: #a86e00; margin: 12px auto 0;
+  }
+  section p { font-size: 17.5px; margin-bottom: 16px; color: #33302a; }
+  .centro { text-align: center; }
+  /* ---------- Chapters ---------- */
+  .capitulos {
+    columns: 2; column-gap: 44px; list-style: none; margin-top: 6px;
+  }
+  .capitulos li {
+    font-size: 16.5px; padding: 7px 0; border-bottom: 1px solid #e3dac6;
+    break-inside: avoid; color: #33302a;
+  }
+  .capitulos .num { color: #a86e00; font-weight: bold; margin-right: 8px; }
+  @media (max-width: 560px) { .capitulos { columns: 1; } h1 { font-size: 33px; } }
+  /* ---------- Excerpt ---------- */
+  .extracto {
+    background: #fffdf6; border: 1px solid #e3dac6; border-left: 4px solid #a86e00;
+    border-radius: 8px; padding: 28px 30px; margin-top: 8px;
+    box-shadow: 0 6px 20px rgba(34,30,24,.06);
+  }
+  .extracto p { font-size: 17.5px; }
+  .extracto .desde { font-size: 13.5px; letter-spacing: 2px; text-transform: uppercase; color: #a86e00; margin-bottom: 14px; }
+  /* ---------- Illustrations ---------- */
+  .galeria {
+    display: grid; grid-template-columns: 1fr 1fr; gap: 18px; margin-top: 8px;
+  }
+  @media (max-width: 560px) { .galeria { grid-template-columns: 1fr; } }
+  .galeria figure {
+    background: #fffdf6; border: 1px solid #e3dac6; border-radius: 8px;
+    padding: 12px; text-align: center;
+  }
+  .galeria img { width: 100%; border-radius: 4px; display: block; }
+  .galeria figcaption { font-size: 14.5px; font-style: italic; color: #57503f; padding-top: 10px; }
+  /* ---------- Readers / community ---------- */
+  .comunidad {
+    background: #221e18; color: #f7f2e7; border-radius: 12px;
+    padding: 38px 30px; text-align: center; margin: 44px 0 10px;
+  }
+  .comunidad h2 { color: #f7f2e7; }
+  .comunidad p { color: #ddd5c2; font-size: 17px; }
+  .comunidad .boton { margin-top: 10px; }
+  /* ---------- Footer ---------- */
+  footer { text-align: center; padding: 44px 20px 54px; }
+  footer .frase { font-style: italic; font-size: 17.5px; color: #57503f; max-width: 560px; margin: 0 auto 18px; }
+  footer .marca { font-size: 13.5px; letter-spacing: 2.5px; text-transform: uppercase; color: #a86e00; }
+  .resena { font-size: 16.5px; color: #57503f; font-style: italic; text-align: center; max-width: 600px; margin: 6px auto 0; }
 </style>
 </head>
 <body>
-  <main class="tarjeta">
-    <img class="portada" src="portada.jpg" alt="Cover of the book I Started at Seven Years Old">
-    <h1>You are not the only one.</h1>
-    <p class="sub">You came here because a book told you the truth about a man who lives what you live. This is that book's home — <strong>Break the Cycle</strong> — a place to stop fighting alone, and in silence.</p>
+
+  <!-- HERO -->
+  <header class="hero wrap">
+    <img class="portada" src="portada.jpg" alt="Cover art of I Started at Seven Years Old — a bunk bed under a moonlit window">
+    <p class="kicker">Break the Cycle presents</p>
+    <h1>I Started at Seven Years Old</h1>
+    <p class="subtitle">You Are Not the Only One: The Story of a Man Who Has Been Fighting in Silence for Thirty-One Years</p>
+    <p class="autor">by <strong>Alfonso Rincón</strong></p>
     <a class="boton amazon" href="https://www.amazon.com/dp/B0GX2ZWCQ2">Get the book on Amazon</a>
-    <a class="boton" href="https://t.me/+49RXy-dfPVAzMzIx">Join the Break the Cycle community on Telegram</a>
-    <p class="nota">Inside the community, readers of the book also receive the <strong>complete audiobook</strong>, to listen to the whole story in the author's chosen voice. You can enter with a nickname: no one has to know your name, and no one will see your face.</p>
-    <p class="frase">&ldquo;An honest prayer of three words is worth more than a silence of thirty years.&rdquo;</p>
+    <p class="formatos">Kindle eBook &amp; Paperback · Also free to read with Kindle Unlimited</p>
+  </header>
+
+  <!-- HOOK -->
+  <div class="gancho">
+    <p>It began when he was seven years old.<br>No one taught him. No one ever knew.</p>
+  </div>
+
+  <main class="wrap">
+
+    <!-- ABOUT THE BOOK -->
+    <section>
+      <h2>About the book</h2>
+      <p>This is not the book of a cured expert. It is the true, complete story of an ordinary man who has lived for more than thirty years with an addiction that began in his childhood — with no abuse, no pornography, and no one ever noticing — and that followed him through his relationships, the birth of his first child, and his marriage.</p>
+      <p>Here he tells everything he was never able to tell anyone: the guilt he carried as a boy, the only piece of advice he ever received and how it closed his mouth for decades, the false doors he believed would cure him — a woman, marriage — and the damage he carries in his body today, the kind almost no man dares to talk about.</p>
+      <p>If you live this in silence, this book is a mirror: you are not the only one. You never were.</p>
+      <p>If you are a father, here you will see what silence does to a child, and why speaking in time changes everything.</p>
+      <p>The author writes under a pen name. He is still in the fight. This book is his first step out loud.</p>
+    </section>
+
+    <!-- INSIDE THE BOOK -->
+    <section>
+      <h2>Inside the book</h2>
+      <ul class="capitulos">
+        <li><span class="num">·</span>Introduction — I Am Not a Cured Expert</li>
+        <li><span class="num">1</span>One Single Room</li>
+        <li><span class="num">2</span>The Discovery</li>
+        <li><span class="num">3</span>The Fear</li>
+        <li><span class="num">4</span>Guilt from the Very Beginning</li>
+        <li><span class="num">5</span>The Advice That Marked Me</li>
+        <li><span class="num">6</span>The Internet Café Era</li>
+        <li><span class="num">7</span>Five Dollars</li>
+        <li><span class="num">8</span>I Thought a Woman Would Cure Me</li>
+        <li><span class="num">9</span>Trying to Quench the Desire</li>
+        <li><span class="num">10</span>The Quiet Year</li>
+        <li><span class="num">11</span>The App</li>
+        <li><span class="num">12</span>I Got Married Waiting for the End</li>
+        <li><span class="num">13</span>The Body Sends the Bill</li>
+        <li><span class="num">14</span>You Are Not the Only One</li>
+        <li><span class="num">·</span>If I Started Today</li>
+        <li><span class="num">·</span>Your First Week</li>
+      </ul>
+    </section>
+
+    <!-- EXCERPT -->
+    <section>
+      <h2>From the introduction</h2>
+      <div class="extracto">
+        <p class="desde">I Am Not a Cured Expert</p>
+        <p>“This book is written by a man who is still in the fight.</p>
+        <p>I say it on the first page because I don't want anyone to buy it under false pretenses: I am not a pastor, I am not a therapist, I am not an “ex” anything. I don't have a five-step method or a victory to show off. I have something different, and I believe scarcer: the complete truth of an ordinary man who has spent more than thirty years — since he was seven — living with an addiction nobody taught him and nobody ever detected.</p>
+        <p>I searched for my story in other books for years. That book did not exist. So I wrote it.”</p>
+      </div>
+    </section>
+
+    <!-- ILLUSTRATIONS -->
+    <section>
+      <h2>Drawings from the book</h2>
+      <div class="galeria">
+        <figure>
+          <img src="ilustracion-01.jpg" alt="Ink drawing of a bunk bed in a small room">
+          <figcaption>Chapter 1 — One Single Room</figcaption>
+        </figure>
+        <figure>
+          <img src="ilustracion-02.jpg" alt="Ink drawing of a bed under the moonlight">
+          <figcaption>Chapter 2 — The Discovery</figcaption>
+        </figure>
+        <figure>
+          <img src="ilustracion-12.jpg" alt="Ink drawing of two wedding rings">
+          <figcaption>Chapter 12 — I Got Married Waiting for the End</figcaption>
+        </figure>
+        <figure>
+          <img src="ilustracion-14.jpg" alt="Ink drawing of lit windows at night">
+          <figcaption>Chapter 14 — You Are Not the Only One</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- ABOUT THE AUTHOR -->
+    <section>
+      <h2>About the author</h2>
+      <p>Alfonso Rincón is a pen name. The author is an ordinary man who has lived for more than thirty years with an addiction that began when he was seven years old — and who is still in the fight. <em>I Started at Seven Years Old</em> is his first book, written so that no man living this in silence has to believe he is the only one.</p>
+      <p class="resena">If this book helps you, an honest review on Amazon — good or bad, the truth — helps the next man find it.</p>
+    </section>
+
+    <!-- READERS / COMMUNITY -->
+    <div class="comunidad">
+      <h2>Already reading the book?</h2>
+      <p>You came here because a book told you the truth about a man who lives what you live. This is that book's home — <strong>Break the Cycle</strong> — a place to stop fighting alone, and in silence.</p>
+      <a class="boton telegram" href="https://t.me/+49RXy-dfPVAzMzIx" style="background:#f7f2e7;color:#221e18;">Join the Break the Cycle community on Telegram</a>
+      <p>Inside the community, readers of the book also receive the <strong>complete audiobook</strong>, to listen to the whole story in the author's chosen voice. You can enter with a nickname: no one has to know your name, and no one will see your face.</p>
+    </div>
+
   </main>
+
+  <!-- FOOTER -->
+  <footer>
+    <p class="frase">“An honest prayer of three words is worth more than a silence of thirty years.”</p>
+    <p class="marca">Break the Cycle</p>
+  </footer>
+
 </body>
 </html>
